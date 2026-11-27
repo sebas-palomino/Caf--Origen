@@ -1,0 +1,183 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 0px;
+    margin: 0px;
+    background-color: beige;
+}
+
+.encabezado {
+    background-color: #2b1d1a;
+    color: #ebe6e6;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.encabezado h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin: 0px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.menu a {
+    color: #d3d2dd;
+    text-decoration: none;
+    background-color: #4b2e2a;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.contenido {
+    background-color: beige;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.destino {
+    background-color: #4b2e2a;
+    border-radius: 8px;
+    border: 1px solid black;
+    padding: 15px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    color: beige;
+}
+
+.imagen {
+    width: 100%;
+    max-width: 100%;
+    height: 700px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #2f5d50;
+    color: beige;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+h2{
+    text-align: center;
+    padding: 1.12rem;
+    color: beige;
+    background-color: #4b2e2a;
+    border-radius: 8px;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+h3{
+    text-align: center;
+}
+
+/* Contenedor principal de la galería */
+
+.galeria {
+    /* Ajusta el selector según la clase o etiqueta HTML que uses para el contenedor */
+    display: grid;
+    /* Crea columnas automáticas que miden al menos 250px y se expanden de manera flexible */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    /* Espacio de separación entre las imágenes */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo para cada elemento o contenedor de imagen */
+.galeria img {
+    width: 100%;
+    height: 700px;
+    max-width: 100%;
+    /* Altura fija para mantener uniformidad, puedes ajustarla */
+    object-fit: cover;
+    /* Evita que la imagen se deforme recortando los bordes si es necesario */
+    border-radius: 10px;
+    /* Bordes redondeados elegantes */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Sutil sombra de profundidad */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Transición suave para el efecto hover */
+    display: block;
+}
+
+/* Efecto al pasar el cursor por encima */
+.galeria-imagenes img:hover,
+.galeria img:hover {
+    transform: translateY(-5px);
+    /* Eleva ligeramente la imagen */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    /* Sombra más pronunciada */
+}
+
+footer {
+    background-color: #2b1d1a;
+    color: #f7f1e8;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.875rem;
+}
+
+.img{
+    width: 100%;
+    max-width: 100%;
+    height: 700px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+@media(min-width: 764px) {
+    .menu {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .menu a {
+        width: 120px;
+    }
+
+    .encabezado h1 {
+        font-size: 2.5rem;
+    }
+
+    .contenido {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media(min-width: 1024px) {
+    .menu a {
+        width: 150px;
+    }
+
+    .encabezado h1 {
+        font-size: 2.8rem;
+    }
+
+    .contenido {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .contenido h3 {
+        font-size: 1.2rem;
+    }
+}

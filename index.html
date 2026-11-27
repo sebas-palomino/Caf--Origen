@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café de Origen</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="JS/menu.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor header_contenido">
+            <a href="#Inicio" class="logo">☕ Café de Origen</a>
+            <button class="menu-boton" aria-label="Abrir menú">☰</button>
+            <nav>
+                <ul class="nav_lista">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="viajes/index.html" class="nav_destacado">Ciudades</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!--HERO-->
+        <section class="hero" id="inicio">
+            <div class="contenedor hero_contenido">
+                <div class="hero_texto">
+                    <h1>El café de las montañas de Colombia</h1>
+                    <p>Tostamos granos de pequeños productores del Huila, Nariño y El Eje Cafetero.
+                        Del cultivo a tu taza en menos de un mes.
+                    </p>
+                    <a href="#productos" class="boton">Ver Productos</a>
+                </div>
+                <img class="hero_imagen" src="https://placehold.co/800x600/4b2e2a/f7f1e8.png?text=Cafe+de+Origen"
+                    alt="Taza de café recien servida">
+            </div>
+        </section>
+        <!--PRODUCTOS-->
+        <section class="productos" id="productos">
+            <div class="contenedor">
+                <h2>Nuestros cafés</h2>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <img src="IMG/huila.webp" alt="Café del Huila">
+                        <div class="tarjeta_cuerpo">
+                            <h3>Huila</h3>
+                            <p>Notas a panela y frutos rojos. Acidez brillante.</p>
+                            <span class="precio">$32.000 · 500g</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="IMG/nariño.jpg" alt="Café de Nariño">
+                        <div class="tarjeta_cuerpo">
+                            <h3>Nariño</h3>
+                            <p>Cultivado a más de 2.000 m. Dulce y floral.</p>
+                            <span class="precio">$35.000 · 500g</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="IMG/eje.webp" alt="Café del Eje Cafetero">
+                        <div class="tarjeta__cuerpo">
+                            <h3>Eje Cafetero</h3>
+                            <p>El clásico colombiano: cuerpo medio y notas a chocolate.</p>
+                            <span class="precio">$29.000 · 500g</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="IMG/sierra.webp" alt="Café de la Sierra Nevada">
+                        <div class="tarjeta__cuerpo">
+                            <h3>Sierra Nevada</h3>
+                            <p>Cultivo orgánico. Notas a nuez y caramelo.</p>
+                            <span class="precio">$34.000 · 500g</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="IMG/tolima.webp" alt="Café del Tolima">
+                        <div class="tarjeta__cuerpo">
+                            <h3>Tolima</h3>
+                            <p>Equilibrado, con notas cítricas y final largo.</p>
+                            <span class="precio">$31.000 · 500g</span>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="IMG/santander.webp" alt="Café de Santander">
+                        <div class="tarjeta__cuerpo">
+                            <h3>Santander</h3>
+                            <p>Bajo sombra. Suave, ideal para empezar el día.</p>
+                            <span class="precio">$30.000 · 500g</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!--CONTACTO-->
+        <section class="contacto" id="contacto">
+            <div class="contenedor">
+                <h2>Visitanos</h2>
+                <div class="contacto_grid">
+                    <div class="contacto_bloque">
+                        <h3>Dirección</h3>
+                        <p>Calle 85 # 12-34, Bogotá</p>
+                    </div>
+                    <div class="contacto_bloque">
+                        <h3>Horario</h3>
+                        <p>Lunes a sábado, 7:00 a.m - 8:00 p.m</p>
+                    </div>
+                    <div class="contacto_bloque">
+                        <h3>Pedidos</h3>
+                        <p>WhatsApp 300 520 1234</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!--PIE DE PÁGINA-->
+    <footer class="footer">
+        <p>© 2026 Café de Origen · Hecho con mobile first</p>
+    </footer>
+</body>
+
+</html>
